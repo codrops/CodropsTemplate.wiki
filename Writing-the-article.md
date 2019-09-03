@@ -14,40 +14,42 @@ For code snippets replace ``<`` and ``>`` with ``&lt;`` and ``&gt;``
 
 Example for HTML:
 
-``
+```
 	<pre class="brush:html"><code>
 	&lt;div class="st-container"&gt;
 	&lt;/div&gt;&lt;!-- // st-container --&gt;
 	</code></pre>
-``
+````
 
 Example for CSS:
 
-``
+```
 	<pre class="brush:css"><code>
 	body {
 	  background: #000;
 	}
 	</code></pre>
-``
+```
 
 Example for JavaScript:
 
-``	
+```	
 	<pre class="brush:js"><code>
 	  ...
 	</code></pre>
-``
+```
 
 Available brushes for code hightlighting: html, scss, css, js, xml, php, mysql or any other if needed: https://highlightjs.org/
 
 # Available styles and shortcodes
 
-``
+Attention/note box:
+
+```
 	<div class="box-attention">
 		<strong>Attention:</strong> Some of these techniques are very experimental and won't work in all browsers.
 	</div>
-``
+```
   
 Codepen embed example:
   
@@ -66,13 +68,13 @@ Optional browser support icons shortcode:
 
 Add this to the end of the article if needed:
 
-``
+```
 	<h2>References and Credits</h2>
 	<ul>
 	  <li><a href="">Some resource</a></li>
 	  <li><a href="">Some resource</a></li>
 	</ul>
-``
+```
 
 Ad shortcode:
 ``[adrotate group="2"]``
