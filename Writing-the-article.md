@@ -15,31 +15,11 @@ For code snippets replace ``<`` and ``>`` with ``&lt;`` and ``&gt;``
 Example for HTML:
 
 ```
-<pre class="brush:html"><code>
+<pre><code>
 &lt;div class="st-container"&gt;
 &lt;/div&gt;&lt;!-- // st-container --&gt;
 </code></pre>
 ````
-
-Example for CSS:
-
-```
-<pre class="brush:css"><code>
-body {
-  background: #000;
-}
-</code></pre>
-```
-
-Example for JavaScript:
-
-```	
-<pre class="brush:js"><code>
-  ...
-</code></pre>
-```
-
-Available brushes for code hightlighting: html, scss, css, js, xml, php, mysql or any other if needed: https://highlightjs.org/
 
 # Available styles and shortcodes
 
