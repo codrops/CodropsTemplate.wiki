@@ -2,14 +2,23 @@
 
 Here's an overview on how we work with our contributors:
 
-- We agree on an idea for the tutorial. This can be anything you'd like to explore and that would be a good fit for Codrops. You can see examples of tutorials here: https://tympanus.net/codrops/category/tutorials/ 
+- We agree on an idea for the demo/tutorial. This can be anything you'd like to explore and that would be a good fit for Codrops. You can see examples of tutorials here: https://tympanus.net/codrops/category/tutorials/ 
 
-- Anytime it's ready, you show us a draft of the final demo(s). You can use a private Codepen or our template and send us the files. 
+- We'll create an account for you on Codrops where you can write the article. You can find more info here: https://github.com/crnacura/CodropsTemplate/wiki/Writing-the-article
 
-- We'll create an account for you on Codrops whenever you're ready to write the article. You can find some tips and useful markup here: https://github.com/crnacura/CodropsTemplate/wiki/Writing-the-article
+- If your final demo(s) will be hosted on Codrops, you might want to use the following template: https://github.com/crnacura/CodropsTemplate and adjust it to your needs.
 
-- Once ready, you can submit the article for review.
+- Once you're finished with the demo(s), you can send it to us (or share a private GitHub repo with "crnacura" and "pbotelho", or a private Codepen) and we prepare the demo version for our server. We add some last styles, the links and our sponsor. While the final demo(s) are hosted on Codrops, you can use private Codepen embeds or Codesandbox embeds for any intermediary steps in the article.
 
-- Under your profile, you can fill in your bio, website and social links, which will appear below the article.
+- Under your profile, you can fill in your bio and social links which will appear below the article. To make you profile image appear, you can associate your email with a picture on Gravatar.com.
+
+- We pay $300 (USD) before we publish (let me know your preferred payment method and details). Please send us an invoice with the following details:
+
+Manoela Ilic
+Floating Imagination - Marketing e Publicidade Lda
+Rua Giacomino Ferrari, Lote 64, Bloco B, 104
+8500-782 Portimão
+Portugal
+EU VAT No.: PT514372605
 
 Any questions? Just shoot us an email to info@tympanus.net
