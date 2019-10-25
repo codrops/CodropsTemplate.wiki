@@ -14,11 +14,11 @@ Here's an overview on how we work with our contributors:
 
 - We pay $300 (USD) before we publish (let me know your preferred payment method and details). Please send us an invoice with the following details:
 
-Manoela Ilic
-Floating Imagination - Marketing e Publicidade Lda
-Rua Giacomino Ferrari, Lote 64, Bloco B, 104
-8500-782 Portimão
-Portugal
-EU VAT No.: PT514372605
+> Manoela Ilic
+> Floating Imagination - Marketing e Publicidade Lda
+> Rua Giacomino Ferrari, Lote 64, Bloco B, 104
+> 8500-782 Portimão
+> Portugal
+> EU VAT No.: PT514372605
 
 Any questions? Just shoot us an email to info@tympanus.net
