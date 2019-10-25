@@ -1,5 +1,3 @@
-# Writing for Codrops
-
 Here's an overview on how we work with our contributors:
 
 - We agree on an idea for the demo/tutorial. This can be anything you'd like to explore and that would be a good fit for Codrops. You can see examples of tutorials here: https://tympanus.net/codrops/category/tutorials/ 
