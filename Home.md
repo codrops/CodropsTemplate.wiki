@@ -19,6 +19,6 @@ Here's an overview on how we work with our contributors:
 	Rua Giacomino Ferrari, Lote 64, Bloco B, 104
 	8500-782 Portimão
 	Portugal
-	EU VAT No.: PT514372605
+	EU VAT No.: PT514372605```
 
 Any questions? Just shoot us an email to info@tympanus.net
