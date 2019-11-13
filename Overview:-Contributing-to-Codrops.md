@@ -1,10 +1,10 @@
 Here's an overview on how we work with our contributors:
 
-- We agree on an idea for the demo/tutorial. This can be anything you'd like to explore and that would be a good fit for Codrops. You can see examples of tutorials here: https://tympanus.net/codrops/category/tutorials/ 
+- We agree on an idea for the demo/tutorial. This can be anything you'd like to explore and that would be a good fit for Codrops. You can see examples of tutorials [here](https://tympanus.net/codrops/category/tutorials/). In case you are writing a case study, please check out this [example](https://tympanus.net/codrops/2019/10/16/case-study-chang-liu-portfolio-v4/).  
 
 - We'll create an account for you on Codrops where you can write the article. You can find more info here: https://github.com/crnacura/CodropsTemplate/wiki/Writing-the-article
 
-- For the final demo(s) that will be hosted on Codrops, you can use the following template https://github.com/crnacura/CodropsTemplate and adjust it to your needs.
+- For any final demo(s) that will be hosted on Codrops, you can use the following template https://github.com/crnacura/CodropsTemplate and adjust it to your needs.
 
 - Once you're finished with the demo(s), you can share a **private** GitHub repo with "crnacura" and "pbotelho" and, if applicable, we prepare the version for our server. We add some final styles, the links and our sponsor. While the final demo(s) are hosted on Codrops, you can use **private** Codepen embeds or Codesandbox embeds for any demos or intermediary steps in the article. 
 
