@@ -42,6 +42,11 @@ Codesandbox example:
 <iframe src="https://codesandbox.io/embed/v8439q295l?fontsize=12" style="width:100%; height:500px; border:0; border-radius: 4px; overflow:hidden;" sandbox="allow-modals allow-forms allow-popups allow-scripts allow-same-origin"></iframe>
 ```
 
+Gyfcat embed:
+````
+[gyfcat_embed id="FocusedSaltyCranefly"]
+````
+
 Optional browser support icons shortcode:
 ``[browsersupport chrome="all" safari="all" opera="all" firefox="flag" ie="9+"]``
 (If a browser is not supported at all, just leave it out)
