@@ -1,6 +1,6 @@
-If you are writing the article directly in WordPress, please use the "text" editor in WordPress instead of the "visual" one, especially if you are planning to write code.
+Log in to WordPress with the credentials you have received and click on "Posts --> Add New". If you are more comfortable writing HTML, you can use the ["code editor"](https://www.pair.com/support/kb/gutenberg-editor-how-to-access-the-code-editor/) instead. 
 
-Images should be a maximum of 800px wide.
+Images should be a maximum of 800px wide. Mary Lou will take care of the featured image.
 
 ``<h2>Section headline example</h2>``
 
