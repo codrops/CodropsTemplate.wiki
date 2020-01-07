@@ -8,7 +8,7 @@ Here's an overview on how we work with our contributors:
 
 - Once you're finished with the demo(s), you can share a **private** GitHub repo with "crnacura" and "botelho" and, if applicable, we prepare the version for our server. We add some final styles, the links and our sponsor. While the final demo(s) are hosted on Codrops, you can use **private** Codepen embeds or Codesandbox embeds for any demos or intermediary steps in the article. 
 
-- Under your profile, you can fill in your bio and social links (the fields ending in "URL") which will appear below the article. To make your profile image appear, you can associate your email with a picture on https://en.gravatar.com/ or upload one on your profile page.
+- Under your profile, you can fill in your bio and social links (the fields ending in "URL") which will appear below the article. To make your profile image appear, you can upload one or associate your email with a picture on https://en.gravatar.com/
 
 - If not agreed otherwise, we pay $300 (USD) before we publish (let me know your preferred payment method and details). Please send us an invoice with the following details (please make sure to include your full address, too):
 
