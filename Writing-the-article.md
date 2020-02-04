@@ -25,8 +25,10 @@ Gyfcat embed:
 ````
 
 Optional browser support icons shortcode:
-``[browsersupport chrome="all" safari="all" opera="all" firefox="flag" ie="9+"]``
+```
+[browsersupport chrome="all" safari="all" opera="all" firefox="flag" ie="9+"]
+````
 (If a browser is not supported at all, just leave it out)
 
 Ad shortcode:
-``[adrotate group="2"]``
+```[adrotate group="2"]```
