@@ -1,35 +1,12 @@
-Log in to WordPress with the credentials you have received and click on "Posts --> Add New". If you are more comfortable writing HTML, you can use the ["code editor"](https://www.pair.com/support/kb/gutenberg-editor-how-to-access-the-code-editor/) instead. 
+Log in to WordPress with the credentials you have received and click on "Posts --> Add New".
 
-Images should be a maximum of 800px wide. Mary Lou will take care of the featured image.
+Images should be a maximum of 800px wide. Video should be of MP4 format.
 
-``<h2>Section headline example</h2>``
+Mary Lou will take care of the featured image.
 
-Example paragraph, no ``<p></p>`` needed:
+Try to section your article using h2 headings and h3 subheadings. Here's an overview on how to use Gutenberg: https://wordpress.org/gutenberg/
 
-Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud <strong>exercitation</strong> ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. <em>Excepteur</em> sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
-
-``<h3>Sub-section headline example</h3>``
-
-For code snippets replace ``<`` and ``>`` with ``&lt;`` and ``&gt;``
-
-Example for HTML:
-
-```
-<pre><code>
-&lt;div class="st-container"&gt;
-&lt;/div&gt;&lt;!-- // st-container --&gt;
-</code></pre>
-````
-
-# Available styles and shortcodes
-
-Attention/note box:
-
-```
-<div class="box-attention">
-	<strong>Attention:</strong> Some of these techniques are very experimental and won't work in all browsers.
-</div>
-```
+## Embeds
 
 Codepen embed example:
 
@@ -50,16 +27,6 @@ Gyfcat embed:
 Optional browser support icons shortcode:
 ``[browsersupport chrome="all" safari="all" opera="all" firefox="flag" ie="9+"]``
 (If a browser is not supported at all, just leave it out)
-
-Add this to the end of the article if needed:
-
-```
-<h2>References and Credits</h2>
-<ul>
-  <li><a href="">Some resource</a></li>
-  <li><a href="">Some resource</a></li>
-</ul>
-```
 
 Ad shortcode:
 ``[adrotate group="2"]``
