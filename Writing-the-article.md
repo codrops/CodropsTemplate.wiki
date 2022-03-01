@@ -6,6 +6,9 @@ Mary Lou will take care of the featured image.
 
 Try to section your article using h2 headings and h3 subheadings. Here's an overview on how to use Gutenberg: https://wordpress.org/gutenberg/
 
+## Code
+If you would like to insert code snippets, you can add a "Prismatic" block and choose/adjust the language in the right sidebar.
+
 ## Embeds
 
 Codepen embed example:
