@@ -12,7 +12,7 @@ Here's an overview on how we work with our contributors:
 
 - Under your profile, you can fill in your bio and social links (the fields ending in "URL") which will appear below the article. To make your profile image appear, you can upload one or associate your email with a picture on https://en.gravatar.com/
 
-- For non-promotional articles we pay $300, if not agreed otherwise. Please send us an invoice with the following details (please make sure to include your full address, too):
+- If we agreed on a payment, please send us an invoice with the following details (please make sure to include your full address, too):
 
 	```Manoela Ilic
 	Floating Imagination - Marketing e Publicidade Lda
