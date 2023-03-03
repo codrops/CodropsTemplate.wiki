@@ -1,13 +1,13 @@
 Log in to WordPress with the credentials you have received and click on "Posts --> Add New".
 
-Images should be a maximum of 800px wide. Video should be of MP4 format.
+Images should be a maximum of 800px wide. Video should be of MP4 format, use https://www.videosmaller.com/ to optimize it.
 
-Mary Lou will take care of the featured image.
+We will take care of the featured image (800 x 600) if you like. 
 
 Try to section your article using h2 headings and h3 subheadings. Here's an overview on how to use Gutenberg: https://wordpress.org/gutenberg/
 
 ## Code
-If you would like to insert code snippets, you can add a "Prismatic" block and choose/adjust the language in the right sidebar.
+If you would like to insert code snippets, add a "Prismatic" block and choose/adjust the language in the right sidebar.
 
 ## Embeds
 
@@ -32,6 +32,3 @@ Optional browser support icons shortcode:
 [browsersupport chrome="all" safari="all" opera="all" firefox="flag" ie="9+"]
 ````
 (If a browser is not supported at all, just leave it out)
-
-Ad shortcode:
-```[adrotate group="2"]```
