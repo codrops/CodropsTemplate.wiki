@@ -22,4 +22,4 @@ Here's an overview on how we work with our contributors:
 	EU VAT No.: PT514372605
 - Once we let you know the publish date and time, make sure to set the GitHub repo to public shortly before :-)
 
-Any questions? Just shoot us an email to info@tympanus.net
+Any questions? Just shoot us an email: contact@codrops.com
