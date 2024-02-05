@@ -14,14 +14,6 @@ Here's an overview on how we work with our contributors:
 
 - Under your profile, you can fill in your bio and social links (the fields ending in "URL"). To make your profile image appear, you can upload one or associate your email with a picture on https://en.gravatar.com/
 
-- If we agreed on a payment, please send us an invoice with the following details (please make sure to include your full address, too):
-
-	```Manoela Ilic
-	Floating Imagination - Marketing e Publicidade Lda
-	Rua Giacomino Ferrari, Lote 64, Bloco B, 104
-	8500-782 Portimão
-	Portugal
-	EU VAT No.: PT514372605
 - Once we let you know the publish date and time, make sure to set the GitHub repo to public shortly before :-)
 
 Any questions? Just shoot us an email: contact@codrops.com
