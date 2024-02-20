@@ -1,8 +1,10 @@
 Log in to WordPress with the credentials you have received and click on "Posts --> Add New".
 
-Images should be a maximum of 800px wide. Video should be of MP4 format, use https://www.videosmaller.com/ to optimize it.
+Images should be a maximum of 1200 pixels wide. 
 
-We will take care of the featured image (800 x 600) if you like. 
+Videos should be MP4 format and you can use https://www.videosmaller.com/ to optimize it.
+
+The featured image should be 800 x 600 pixels. This is set in the right sidebar under "Featured Image". You don't need to worry about any other meta fields.
 
 Try to section your article using h2 headings and h3 subheadings. Here's an overview on how to use Gutenberg: https://wordpress.org/gutenberg/
 
@@ -21,11 +23,6 @@ Codesandbox example:
 ```
 <iframe src="https://codesandbox.io/embed/v8439q295l?fontsize=12" style="width:100%; height:500px; border:0; border-radius: 4px; overflow:hidden;" sandbox="allow-modals allow-forms allow-popups allow-scripts allow-same-origin"></iframe>
 ```
-
-Gyfcat embed:
-````
-[gyfcat_embed id="FocusedSaltyCranefly"]
-````
 
 Optional browser support icons shortcode:
 ```
