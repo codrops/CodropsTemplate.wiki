@@ -1,8 +1,8 @@
 Here's an overview on how we work with our contributors.
 
-- If you are writing a case study, please check out these [examples on Codrops](https://tympanus.net/codrops/tag/case-study/) or [awesome-casestudy](https://github.com/luruke/awesome-casestudy) for inspiration. 
+- **If you are writing a case study**, please check out these [examples on Codrops](https://tympanus.net/codrops/tag/case-study/) or [awesome-casestudy](https://github.com/luruke/awesome-casestudy) for inspiration. 
 
-- If you're writing a tutorial: We agree on an idea for the demo/tutorial. This can be anything you'd like to explore and that would be a good fit for Codrops. See our [tutorials section](https://tympanus.net/codrops/category/tutorials/) for examples. Note that, if not agreed otherwise, the article/demo should be exclusive, meaning that it should not be published anywhere else.
+- **If you're writing a tutorial**, see our [tutorials section](https://tympanus.net/codrops/category/tutorials/) for examples. Note that, if not agreed otherwise, the article/demo should be exclusive, meaning that it should not be published anywhere else.
 
 - We'll create an account for you on Codrops where you can write the article. You can find more info here: https://github.com/crnacura/CodropsTemplate/wiki/Writing-the-article
 
