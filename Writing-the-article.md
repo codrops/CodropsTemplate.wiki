@@ -13,7 +13,14 @@ If you would like to insert code snippets, add a "Prismatic" block and choose/ad
 
 ## Embeds
 
-Codepen embed example:
+For Codepen embeds click on "embed" in the bottom right corner of the Codepen page and select the WordPress shortcode option. Copy that into a new Shortcode element in the article.
+
+![Codepen embed](https://tympanus.net/codrops/wp-content/uploads/2024/04/codpenembed.png)
+
+Add the following value: theme_id="light"
+And adjust the height to 500.
+
+Here's an example:
 
 ```
 [codepen_embed height="542" theme_id="light" slug_hash="148b441363a320d4b46cb5ff835525ef" default_tab="result" user="SaraSoueidan"]See the Pen <a href='https://codepen.io/SaraSoueidan/pen/148b441363a320d4b46cb5ff835525ef/'>feTurbluence: baseFrequency</a> by Sara Soueidan (<a href='https://codepen.io/SaraSoueidan'>@SaraSoueidan</a>) on <a href='https://codepen.io'>CodePen</a>.[/codepen_embed]
