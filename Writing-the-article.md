@@ -2,7 +2,7 @@ Log in to WordPress with the credentials you have received and click on "Posts -
 
 Images should be a maximum of 1200 pixels wide. 
 
-Videos should be MP4 format and you can use https://www.videosmaller.com/ to optimize it.
+Videos should be MP4 format and you can use https://www.videosmaller.com/ to optimize it. Try keeping each video below 5MB.
 
 The featured image should be 800 x 600 pixels. This is set in the right sidebar under "Featured Image". You don't need to worry about any other meta fields.
 
