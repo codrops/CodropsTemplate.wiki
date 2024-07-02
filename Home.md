@@ -1,4 +1,7 @@
-Codrops Demo Template
+# Codrops Demo Template
+
+Check out the nav on the right for links.
+
 
 `In the realm of code, they stand so tall,`
 `With hearts so kind, they give their all.`
