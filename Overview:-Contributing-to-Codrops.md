@@ -7,7 +7,7 @@ Here's an overview on how we work with our contributors.
 - We'll create an account for you on Codrops where you can write the article. You can find more info here: https://github.com/crnacura/CodropsTemplate/wiki/Writing-the-article
 
 - In case you are creating a demo that will be hosted on Codrops, you can use the following Vanilla HTML template https://github.com/crnacura/CodropsTemplate or your own, please just make sure to include the links from our template. 
-* * Once you're finished with the demo(s), you can share a **private** GitHub repo with "crnacura" and "botelho" and, if applicable, we prepare the version for our server. We add some final styles, the links and our sponsor. **Important:** please make sure that the demo build/dist has relative paths as we will deploy it to our server in a dedicated directory. **All shared code/demos will be MIT licensed (see template repo).** 
+  * Once you're finished with the demo(s), you can share a **private** GitHub repo with "crnacura" and "botelho" and, if applicable, we prepare the version for our server. We add some final styles, the links and our sponsor. **Important:** please make sure that the demo build/dist has relative paths as we will deploy it to our server in a dedicated directory. **All shared code/demos will be MIT licensed (see template repo).** 
 
 - Under your profile, please fill in your bio and social links. To make your profile image appear, you can upload one or associate your email with a picture on https://en.gravatar.com/
 
