@@ -7,12 +7,12 @@ Welcome and thank you for your interest in contributing! We're excited to collab
 - **We'll create an account for you on Codrops** where you can write the article. You can find more info here: https://github.com/crnacura/CodropsTemplate/wiki/Writing-the-article
 
 - **In case you are creating a demo** that will be hosted on Codrops:
-  * You can use the following HTML template https://github.com/crnacura/CodropsTemplate or, in case you are using your own, please include the links from the frame. 
-  * **Important:** please make sure that the demo build/dist has relative paths as we will deploy it to our server in a dedicated directory.
-  * Make sure to use some sort of preloader if you use images/other assets. You can add the `loading` class to the body and remove it once assets are loaded.
+  * You can use the following **HTML template** https://github.com/crnacura/CodropsTemplate or, in case you are using your own, please include the links from the frame. 
+  * **Important:** please make sure that the demo build/dist has **relative paths** as we will deploy it to our server in a dedicated directory.
+  * Make sure to use some sort of **preloader** if you use images/other assets. You can add the `loading` class to the body and remove it once assets are loaded.
   * Once you're finished with the demo(s), share a **private** GitHub repo with "crnacura" and "botelho" and, if applicable, we prepare the version for our server. 
-  * We add some final styles, the links and our sponsor. 
-  * All shared code/demos will be MIT licensed (see template repo).
+  * We add some **final styles**, the links and our sponsor. 
+  * All shared code/demos will be **MIT licensed**.
 
 - **Under your profile**, please fill in your bio and social links. To make your profile image appear, you can upload one or associate your email with a picture on https://en.gravatar.com/
 
