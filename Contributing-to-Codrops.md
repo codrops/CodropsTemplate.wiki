@@ -1,4 +1,4 @@
-Here's an overview on how we work with our contributors.
+Welcome to Codrops, and thank you for your interest in contributing! We're excited to collaborate with creative individuals like you. Whether you're writing a case study, crafting a tutorial, or developing a demo, here’s a quick guide to get you started.
 
 - **If you are writing a case study**, please check out these [examples on Codrops](https://tympanus.net/codrops/tag/case-study/) or [awesome-casestudy](https://github.com/luruke/awesome-casestudy) for inspiration. 
 
