@@ -1,10 +1,14 @@
 Welcome and thank you for your interest in contributing! We're excited to collaborate with creative individuals like you. Whether you're writing a case study, crafting a tutorial, or developing a demo, here’s a quick guide to get you started.
 
-- **If you are writing a case study**, please check out these [examples on Codrops](https://tympanus.net/codrops/tag/case-study/) or [awesome-casestudy](https://github.com/luruke/awesome-casestudy) for inspiration. 
+- **We'll create an account for you on Codrops** where you can write the article. You can find more info here: https://github.com/crnacura/CodropsTemplate/wiki/Writing-the-article
+
+- **Under your profile**, please fill in your bio and social links. To make your profile image appear, you can upload one or associate your email with a picture on https://en.gravatar.com/
+
+- **If you are writing a case study**, please check out these [examples on Codrops](https://tympanus.net/codrops/tag/case-study/) or [awesome-casestudy](https://github.com/luruke/awesome-casestudy) for inspiration.
+
+- **If you are writing a Designer Spotlight**, please check out [this page](https://github.com/codrops/CodropsTemplate/wiki/Designer-Spotlight). 
 
 - **If you're writing a tutorial**, see our [tutorials section](https://tympanus.net/codrops/category/tutorials/) for examples. Note that, if not agreed otherwise, the article/demo should be exclusive, meaning that it should not be published anywhere else.
-
-- **We'll create an account for you on Codrops** where you can write the article. You can find more info here: https://github.com/crnacura/CodropsTemplate/wiki/Writing-the-article
 
 - **In case you are creating a demo** that will be hosted on Codrops:
   * You can use the following **HTML template** https://github.com/crnacura/CodropsTemplate or, in case you are using your own, please include the links from the frame. 
@@ -13,9 +17,6 @@ Welcome and thank you for your interest in contributing! We're excited to collab
   * Once you're finished with the demo(s), share a **private** GitHub repo with "crnacura" and "botelho" and, if applicable, we prepare the version for our server. 
   * We add some **final styles**, the links and our sponsor. 
   * All shared code/demos will be **MIT licensed**.
+  * Once we let you know the publish date and time, make sure to **set any GitHub repo to public** shortly before :-)
 
-- **Under your profile**, please fill in your bio and social links. To make your profile image appear, you can upload one or associate your email with a picture on https://en.gravatar.com/
-
-- Once we let you know the publish date and time, make sure to **set any GitHub repo to public** shortly before :-)
-
-Any questions? **Just shoot us an email: contact@codrops.com**
+Any questions? **Just shoot us an [email](contact@codrops.com)**
