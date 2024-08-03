@@ -6,7 +6,7 @@ Here's a rough guide on how to write your spotlight feature:
   *  Description: What was the project about?
   *  Visuals: Include images or videos.
 
-* Optionally:
+* Optionally (for each):
   *  Challenges: What challenges did you face and how did you overcome them?
   *  Achievements: Any notable outcomes or feedback?
   *  Personal notes: Why did you like this work, any interesting background story, any special inspiration for this? 
