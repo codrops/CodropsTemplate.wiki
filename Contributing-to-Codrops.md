@@ -10,6 +10,8 @@ Welcome and thank you for your interest in contributing! We're excited to collab
 
 - **If you're writing a tutorial**, see our [tutorials section](https://tympanus.net/codrops/category/tutorials/) for examples. Note that, if not agreed otherwise, the article/demo should be exclusive, meaning that it should not be published anywhere else.
 
+- **Please don't edit the article after publication** or it will turn a published post into a draft! Send us changes directly and we'll make sure to update the article.
+
 - **In case you are creating a demo** that will be hosted on Codrops:
   * You can use the following **HTML template** https://github.com/crnacura/CodropsTemplate or, in case you are using your own, please include the links from the frame. 
   * **Important:** please make sure that the demo build/dist has **relative paths** as we will deploy it to our server in a dedicated directory.
