@@ -28,7 +28,7 @@ Here's an example:
 
 For a Codesandbox, use the custom HTML element and insert the embed code. Here's an example:
 ```
-<iframe src="https://codesandbox.io/embed/v8439q295l?fontsize=12" style="width:100%; height:500px; border:0; border-radius: 4px; overflow:hidden;" sandbox="allow-modals allow-forms allow-popups allow-scripts allow-same-origin"></iframe>
+<iframe src="https://codesandbox.io/embed/v8439q295l?view=preview&hidenavigation=1&runonclick=1" style="width:100%; height:500px; border:0; border-radius: 4px; overflow:hidden;" sandbox="allow-modals allow-forms allow-popups allow-scripts allow-same-origin"></iframe>
 ```
 
 **Please don't edit the article after publication** or it will turn a published post into a draft! Send us changes directly and we'll make sure to update the article.
