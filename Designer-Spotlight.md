@@ -30,4 +30,6 @@ For Instagram (if you're on it), it would be fantastic if you create some slides
 
 If you need our logotype in vector format, you can download it [here](https://tympanus.net/codrops/wp-content/uploads/2024/08/codrops_logo.svg).
 
-Any questions? Shoot us an [email](contact@codrops.com).
+For the uploaded videos it would be fantastic if they could be of MP4 format and optimized to reduce loading times. You can use tools like [HandBrake](https://handbrake.fr/) which drastically reduce video size or an online tool like [VideoSmaller](https://www.videosmaller.com/). Let us know if you need help with that!
+
+Any questions? Shoot us an [email](contact@codrops.com). 
