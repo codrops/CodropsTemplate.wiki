@@ -24,9 +24,9 @@ Here's a rough guide on how to write your spotlight feature:
 
 You can see our first Designer Spotlight article [here](https://tympanus.net/codrops/2024/08/01/designer-spotlight-artemii-lebedev/).
 
-The featured image should be of ratio 4/3 (1600/1200) like this [example](https://codrops-1f606.kxcdn.com/codrops/wp-content/uploads/2024/07/Artemii_DesignerSpotlight-1536x1152.jpg?x49793). You can create your own version for the featured image, just include "Designer Spotlight", the [Codrops logo](https://tympanus.net/codrops/wp-content/uploads/2024/08/codrops-logo_blue-min.svg) and your name and image. 
+The featured image should be of ratio 4/3 (1600/1200) like this [example](https://codrops-1f606.kxcdn.com/codrops/wp-content/uploads/2024/07/Artemii_DesignerSpotlight-1536x1152.jpg?x49793). You can create your own version with your own twist for the featured image, just include "Designer Spotlight", the [Codrops logo](https://tympanus.net/codrops/wp-content/uploads/2024/08/codrops-logo_blue-min.svg) and your name and image/logo. 
  
-For Instagram (if you're on it), it would be fantastic if you create some slides like here: https://www.instagram.com/p/C-INLhNiYsf/?img_index=1 which we will then share as a collaborative post. 
+For Instagram (if you're on it), it would be fantastic if you create some slides like here: https://www.instagram.com/p/C-INLhNiYsf/?img_index=1 which we can then share as a collaborative post. 
 
 If you need our logotype in vector format, you can download it [here](https://tympanus.net/codrops/wp-content/uploads/2024/08/codrops_logo.svg).
 
