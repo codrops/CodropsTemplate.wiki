@@ -6,6 +6,8 @@ Welcome and thank you for your interest in contributing! We're excited to collab
 
 - **If you are writing a case study**, please check out these [examples on Codrops](https://tympanus.net/codrops/tag/case-study/) or [awesome-casestudy](https://github.com/luruke/awesome-casestudy) for inspiration.
 
+- **If you are writing a Designer Spotlight**, please check out [this page](https://github.com/codrops/CodropsTemplate/wiki/Designer-Spotlight). 
+
 - **If you are writing a Developer Spotlight**, please check out [this page](https://github.com/codrops/CodropsTemplate/wiki/Developer-Spotlight). 
 
 - **If you're writing a tutorial**, see our [tutorials section](https://tympanus.net/codrops/category/tutorials/) for examples. Note that, if not agreed otherwise, the article/demo should be exclusive, meaning that it should not be published anywhere else.
