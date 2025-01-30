@@ -22,7 +22,7 @@ Here's a rough guide on how to write your spotlight feature:
  * Message to Readers: Any advice or personal message, a quote, anything you learned, you want to share?
  * Contact Information: How can people follow your work or get in touch?
 
-You can see our first Designer Spotlight article [here](https://tympanus.net/codrops/2024/08/01/designer-spotlight-artemii-lebedev/).
+You can see all previous Designer Spotlight articles [here](https://tympanus.net/codrops/tag/designer-spotlight/).
 
 The featured image should be of ratio 4/3 (1600/1200) like this [example](https://tympanus.net/codrops/wp-content/uploads/2024/07/Artemii_DesignerSpotlight-1536x1152.jpg?x49793). We encourage you to create your own unique version of the featured image, just include "Designer Spotlight", the [Codrops logo](https://tympanus.net/codrops/wp-content/uploads/2024/08/codrops-logo_blue-min.svg) and your name and image/logo. 
  
