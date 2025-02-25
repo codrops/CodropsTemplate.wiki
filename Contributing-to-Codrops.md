@@ -23,4 +23,6 @@ Welcome and thank you for your interest in contributing! We're excited to collab
   * All shared code/demos will be **MIT licensed**.
   * Once we let you know the publish date and time, make sure to **set any GitHub repo to public** shortly before :-)
 
+Please note that, unless agreed otherwise, the article should be exclusive to Codrops and should not be published anywhere else.
+
 Any questions? **Just shoot us an [email](contact@codrops.com)**
