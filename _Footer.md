@@ -1,1 +1,1 @@
-(c) Codrops 2024
+(c) Codrops 2025
