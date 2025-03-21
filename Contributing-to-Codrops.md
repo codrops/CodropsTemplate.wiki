@@ -4,7 +4,7 @@ Welcome and thank you for your interest in contributing! We're excited to collab
 
 - **Under your profile**, please fill in your bio and social links. To make your profile image appear, you can upload one or associate your email with a picture on https://en.gravatar.com/
 
-- **If you are writing a case study**, please check out these [examples on Codrops](https://tympanus.net/codrops/tag/case-study/) or [awesome-casestudy](https://github.com/luruke/awesome-casestudy) for inspiration. Our audience is web development focused, so tech-related details are highly appreciated.
+- **If you are writing a case study**, please check out these [examples on Codrops](https://tympanus.net/codrops/tag/case-study/) or [awesome-casestudy](https://github.com/luruke/awesome-casestudy) for inspiration. As our community is web development focused, tech-related details are highly valuable.
 
 - **If you are writing a Designer Spotlight**, please check out [this page](https://github.com/codrops/CodropsTemplate/wiki/Designer-Spotlight). 
 
