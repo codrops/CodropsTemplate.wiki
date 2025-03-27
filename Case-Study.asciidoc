@@ -26,3 +26,7 @@ A great case study doesn’t just show off the final result—it shares the jour
 ---
 
 Be generous with your insights—what seems obvious to you might be eye-opening to someone else. The best case studies feel thoughtful, practical, and personal.
+
+Here you can find [all Codrops Case Studies](https://tympanus.net/codrops/tag/case-study/)
+
+This one was our most successful one: [Stas Bondar ’25: The Code & Techniques Behind a Next-Level Portfolio](https://tympanus.net/codrops/2025/03/25/stas-bondar-25-the-code-techniques-behind-a-next-level-portfolio/)
