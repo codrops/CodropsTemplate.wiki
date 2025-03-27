@@ -1,6 +1,8 @@
+# Writing a Case Study
+
 A great case study doesn’t just show off the final result—it shares the journey. Think of it as an opportunity to walk readers through your process, highlight the tools you used, and explain the creative or technical choices you made. Aim for **at least 1000 words**, and feel free to be personal and honest along the way.
 
-If your approach is more design-led, that’s totally fine—feel free to include early sketches, wireframes, visual explorations, or style directions. Those can be just as insightful as technical breakdowns.
+If your approach is more design-led, that’s great, too! Feel free to include early sketches, wireframes, visual explorations, or style directions. Those can be just as insightful as technical breakdowns.
 
 ## Some suggestions on what to include
 
@@ -11,7 +13,7 @@ If your approach is more design-led, that’s totally fine—feel free to includ
   What frameworks or libraries did you use, and why were they a good fit?
 
 - **Feature breakdowns**  
-  Pick a few standout interactions, animations, or components. Walk through how they work—bonus points for code snippets.
+  Pick a few standout interactions, animations, or components. Walk through how they work—feel free to include code snippets if they help explain the implementation.
 
 - **Visual & interaction design**  
   Scroll-based effects, transitions, shaders, physics—whatever brings the project to life, explain your thinking behind it.
@@ -29,6 +31,6 @@ If your approach is more design-led, that’s totally fine—feel free to includ
 
 Be generous with your insights—what seems obvious to you might be eye-opening to someone else. The best case studies feel thoughtful, practical, and personal.
 
-Here you can find [all Codrops Case Studies](https://tympanus.net/codrops/tag/case-study/)
+Here you can find [all Codrops Case Studies](https://tympanus.net/codrops/tag/case-study/).
 
-This one was our most successful one: [Stas Bondar ’25: The Code & Techniques Behind a Next-Level Portfolio](https://tympanus.net/codrops/2025/03/25/stas-bondar-25-the-code-techniques-behind-a-next-level-portfolio/)
+This one was our most successful one: [Stas Bondar ’25: The Code & Techniques Behind a Next-Level Portfolio](https://tympanus.net/codrops/2025/03/25/stas-bondar-25-the-code-techniques-behind-a-next-level-portfolio/).
