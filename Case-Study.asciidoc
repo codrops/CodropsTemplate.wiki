@@ -1,8 +1,6 @@
-# Writing a Case Study
-
 A great case study doesn’t just show off the final result—it shares the journey. Think of it as an opportunity to walk readers through your process, highlight the tools you used, and explain the creative or technical choices you made. Aim for **at least 1000 words**, and feel free to be personal and honest along the way.
 
-## What to Include (Suggestions)
+## Some suggestions on what to include
 
 - **Project backstory**  
   What inspired it? How long did it take? Any unique challenges or turning points?
