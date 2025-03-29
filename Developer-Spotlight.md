@@ -1,29 +1,50 @@
-Here's a rough guide on how to write your spotlight feature:
+This is your space to share your work, your journey, and what matters to you as a developer. Don’t worry about being overly polished—just be real. We’ve outlined a few ideas below to help you get started, but feel free to adapt it to your own style.
 
-1.  **Brief Introduction:** A short paragraph about who you are and what you do.
-2.  **Showcase** of your best/favorite works (at least 4)
-* For each you can add:
-  *  Description: What was the project about?
-  *  Visuals: Include images or videos
-  *  Tech Stack
+### 1. Introduction: 
+- **A short paragraph about who you are, what you do, and what excites you about development.**
 
-* Optionally (for each):
-  *  Who did you collaborate with?
-  *  Challenges: What challenges did you face and how did you overcome them?
-  *  Achievements: Any notable outcomes or feedback?
-  *  Personal notes: Why did you like this work, any interesting background story, any special inspiration for this? 
+### 2. Projects You’re Proud Of  
+- **Pick at least 4 projects that matter to you—whether they challenged you, taught you something new, or just felt great to build.**
 
-3. **A bit more about you:**
- * Background: Brief biography and career highlights
- * Philosophy: Your main principles or approach to implementing projects
- * Tools and Techniques: Favorite tools and work flows you use
- * What are you currently learning?
- * What are you struggling with?
+For each project, you can include:
+- **Visuals:** Screenshots, gifs, videos (or links)
+- **What it was:** A brief description
+- **Tech stack:** What tools/languages you used
 
-4. **Final Thoughts**
- * Message to Readers: Any advice or personal message, a quote, anything you learned, you want to share?
- * Anything else you'd like to include
+Optional (but encouraged):
+- Who you collaborated with
+- Challenges you faced and how you solved them
+- Any recognition or feedback you received
+- Why this project stood out for you (inspiration, story, lessons learned)
 
-The featured image should be of ratio 4/3 (1600/1200). Here is an [example](https://tympanus.net/codrops/wp-content/uploads/2025/01/codrops-article-thumbnail-2-1536x1152.jpg?x43630). We encourage you to create your own version of the featured image, just include "Developer Spotlight", the [Codrops logo](https://tympanus.net/codrops/wp-content/uploads/2025/02/codrops-logo-2025.svg) and your name and image/logo. The (new) Codrops blue is #485ae1. If design is not your strength, no problem at all, just send us/upload an image of you and we'll take care of it.
- 
-Any questions? Shoot us an [email](contact@codrops.com).
+---
+
+### 3. About You  
+Help readers understand your background and approach:
+- **Bio:** A bit about your path—education, career, or how you got into creative dev
+- **Philosophy:** Your mindset or principles when approaching a project
+- **Tools & Workflow:** What tools or frameworks you enjoy working with
+- **Currently Learning:** Anything new you’re exploring
+- **Current Challenges:** Things you’re still figuring out
+
+---
+
+### 4. Final Thoughts  
+Wrap things up however you like:
+- A message to readers
+- Advice, reflections, or something you've learned
+- A favorite quote or idea that sticks with you
+
+---
+
+### Featured Image  
+- **Size:** 1600×1200 (4:3 ratio)  
+- Include:
+  - "Developer Spotlight"
+  - Your name
+  - The [Codrops logo](https://tympanus.net/codrops/wp-content/uploads/2025/02/codrops-logo-2025.svg)
+  - Use the Codrops blue: `#485ae1`
+
+Don’t worry if design isn’t your thing—just send us a photo or logo and we’ll take care of it.
+
+Questions? We’re here to help. Feel free to reach out at [codrops@gmail.com](mailto:codrops@gmail.com).
