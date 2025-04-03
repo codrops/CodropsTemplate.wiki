@@ -1,6 +1,6 @@
 Log in to WordPress with the credentials you have received and click on "Posts --> Add New".
 
-Images should be a maximum of 1200 pixels wide. 
+Images should be a maximum of 1600 pixels wide. 
 
 Videos should be MP4 format and you can use https://www.videosmaller.com/ to optimize it. Try keeping each video below 5MB.
 
