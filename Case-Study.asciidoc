@@ -31,4 +31,6 @@ Be generous with your insights—what seems obvious to you might be eye-opening 
 
 Here you can find https://tympanus.net/codrops/tag/case-study/[all Codrops Case Studies]
 
+For Instagram (if you're on it), it would be fantastic if you create some slides or share a video with us that we can use to create a post like https://www.instagram.com/p/DHSvVZeueyO/[this one]. 
+
 This one was our most successful one: https://tympanus.net/codrops/2025/03/25/stas-bondar-25-the-code-techniques-behind-a-next-level-portfolio/[Stas Bondar ’25: The Code & Techniques Behind a Next-Level Portfolio]
