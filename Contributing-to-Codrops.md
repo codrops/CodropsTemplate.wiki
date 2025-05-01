@@ -14,6 +14,8 @@ Welcome and thank you for your interest in contributing! We're excited to collab
 
 - **If you're writing a tutorial**, see our [tutorials section](https://tympanus.net/codrops/category/tutorials/) for examples. Note that, if not agreed otherwise, the article/demo should be exclusive, meaning that a duplicate should not be published anywhere else.
 
+- **Commit to a Submission Week**: To help us stay organized and ensure a smooth publishing process, please let us know **which week you plan to submit your article/demo**. We ask that you commit to a specific week, and we'll count on your timely submission during that period. If anything changes, no problem, just let us know enough time before.
+
 - **Please don't edit the article after publication** or it will turn a published post into a draft! Send us changes directly and we'll make sure to update the article.
 
 - **In case you are creating a demo** that will be hosted on Codrops:
