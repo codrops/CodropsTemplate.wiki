@@ -10,6 +10,8 @@ Welcome and thank you for your interest in contributing! We're excited to collab
 
 - **If you are writing a Developer Spotlight**, please check out [this page](https://github.com/codrops/CodropsTemplate/wiki/Developer-Spotlight). 
 
+- **If you are writing an Artist Feature**, please check out [this page](https://github.com/codrops/CodropsTemplate/wiki/Developer-Spotlight). 
+
 - **If you're writing a tutorial**, see our [tutorials section](https://tympanus.net/codrops/category/tutorials/) for examples. Note that, if not agreed otherwise, the article/demo should be exclusive, meaning that a duplicate should not be published anywhere else.
 
 - **Please don't edit the article after publication** or it will turn a published post into a draft! Send us changes directly and we'll make sure to update the article.
