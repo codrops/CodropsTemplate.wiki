@@ -1,15 +1,17 @@
 Here's a rough guide on how to write your spotlight feature:
 
-1.  **Brief Introduction:** A short paragraph about who you are and what you do.
-2.  **Showcase** of your best/favorite works (4 to 8)
-* For each you can add:
-  *  Description: What was the project about?
-  *  Visuals: Include images or videos.
+### 1. Brief Introduction
+- A paragraph about who you are and what you currently do.
 
-* Optionally (for each):
-  *  Challenges: What challenges did you face and how did you overcome them?
-  *  Achievements: Any notable outcomes or feedback?
-  *  Personal notes: Why did you like this work, any interesting background story, any special inspiration for this? 
+### 2. Showcase
+- 4 to 8 of your favorite works
+- For each you can add:
+  - Description: What was the project about? 
+  - Visuals: Include images or videos.
+- Optionally (for each):
+  - Challenges: What challenges did you face and how did you overcome them?
+  - Achievements: Any notable outcomes or feedback?
+  - Personal notes: Why did you like this work, any interesting background story, any special inspiration for this? 
 
 3. **A bit more about you:**
  * Background: Brief biography and career highlights.
