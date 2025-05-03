@@ -1,4 +1,8 @@
-This is your space to share your work, your journey, and what matters to you as a developer. Don’t worry about being overly polished—just be real. We’ve outlined a few ideas below to help you get started, but feel free to adapt it to your own style.
+This is your space to share your work, your journey, and what matters to you as a developer. Don’t worry about being overly polished—just be real. 
+
+Have a look at our previous spotlights [here](https://tympanus.net/codrops/tag/developer-spotlight).
+
+We’ve outlined a few ideas below to help you get started, but feel free to adapt it to your own style.
 
 ### 1. Introduction: 
 - **A short paragraph about who you are, what you do, and what excites you about development.**
