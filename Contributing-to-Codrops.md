@@ -10,7 +10,7 @@ Welcome and thank you for your interest in contributing! We're excited to collab
 
 - **If you are writing a Developer Spotlight**, please check out [this page](https://github.com/codrops/CodropsTemplate/wiki/Developer-Spotlight). 
 
-- **If you are writing a Creative Process article***, please check out [this page](https://github.com/codrops/CodropsTemplate/wiki/Creative-Process).
+- **If you are writing a Creative Process** article, please check out [this page](https://github.com/codrops/CodropsTemplate/wiki/Creative-Process).
 
 - **If you are writing an Artist Feature**, please check out [this page](https://github.com/codrops/CodropsTemplate/wiki/Feature). 
 
