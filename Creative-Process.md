@@ -5,8 +5,8 @@ Sharing your creative journey can inspire and educate others in the community. A
 
 These are just some ideas, no need to be strict with any structure. Each project is unique, so feel free to tell the unique story behind it :)
 
-### 1. Intro: Who You Are
-- Short bio: name, location, role
+### 1. Intro: A bit about you and your background
+- Who you are and what you do
 - Why you created this piece
 
 ### 2. The Idea
