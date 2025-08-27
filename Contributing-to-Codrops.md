@@ -1,6 +1,6 @@
 Welcome and thank you for your interest in contributing! We're excited to collaborate with creative individuals like you. Whether you're writing a case study, crafting a tutorial, or developing a demo, here’s a quick guide to get you started.
 
-- **We'll create an account for you on Codrops** where you can write the article. Please get familiar with the writing tools available in this [guide](https://github.com/crnacura/CodropsTemplate/wiki/Writing-the-article).
+- **We'll create an account for you on Codrops** where you can write the article. **Please get familiar** with the writing tools available in this [guide](https://github.com/crnacura/CodropsTemplate/wiki/Writing-the-article).
 
 - **Under your profile**, please fill in your bio and social links. To make your profile image appear, you can upload one or associate your email with a picture on [Gravatar](https://en.gravatar.com/)
 
