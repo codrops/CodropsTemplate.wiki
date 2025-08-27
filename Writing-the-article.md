@@ -4,7 +4,7 @@ Log in to WordPress with the credentials you have received and click on "Posts -
 
 You can write your article now. Simply use the blocks available when you type "/".
 
-The blocks that are relevant are the following: Prismatic (for code), Image, Video, Gallery, Paragraph, Heading, Quote and List.
+Relevant blocks are: **Prismatic (for code), Image, Video, Gallery, Paragraph, Heading, Quote and List**
 
 There is no need to style (text) elements on the right sidebar, simply use the default styles. If you'd like to preview your article click the following icon:
 
