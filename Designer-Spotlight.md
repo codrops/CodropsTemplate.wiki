@@ -21,6 +21,7 @@ You can see all previous spotlights [here](https://tympanus.net/codrops/tag/desi
  * Tools and Techniques: Favorite tools or methods you use.
  * Inspiration: What inspires your work?
  * Future Goals: What do you aim to achieve in the future?
+ * Photo of your workspace
 
 ### 4. Final Thoughts
  * Message to Readers: Any advice or personal message, a quote, anything you learned, you want to share?
