@@ -30,6 +30,7 @@ Help readers understand your background and approach:
 - **Tools & Workflow:** What tools or frameworks you enjoy working with
 - **Currently Learning:** Anything new you’re exploring
 - **Current Challenges:** Things you’re still figuring out
+- Photo of your workspace
 
 ---
 
