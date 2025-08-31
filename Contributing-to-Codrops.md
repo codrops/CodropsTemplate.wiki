@@ -4,15 +4,7 @@ Welcome and thank you for your interest in contributing! We're excited to collab
 
 - **Under your profile**, please fill in your bio and social links. To make your profile image appear, you can upload one or associate your email with a picture on [Gravatar](https://en.gravatar.com/)
 
-- **If you are writing a Case Study**, please check out [this page](https://github.com/codrops/CodropsTemplate/wiki/Case-Study). 
-
-- **If you are writing a Designer Spotlight**, please check out [this page](https://github.com/codrops/CodropsTemplate/wiki/Designer-Spotlight). 
-
-- **If you are writing a Developer Spotlight**, please check out [this page](https://github.com/codrops/CodropsTemplate/wiki/Developer-Spotlight). 
-
-- **If you are writing a Creative Process** article, please check out [this page](https://github.com/codrops/CodropsTemplate/wiki/Creative-Process).
-
-- **If you are writing an Artist Feature**, please check out [this page](https://github.com/codrops/CodropsTemplate/wiki/Feature). 
+- Depending on what you are writing, please have a look at the relevant templates:[Case Study](https://github.com/codrops/CodropsTemplate/wiki/Case-Study), [Designer Spotlight](https://github.com/codrops/CodropsTemplate/wiki/Designer-Spotlight), [Developer Spotlight](https://github.com/codrops/CodropsTemplate/wiki/Developer-Spotlight), [Studio/Agency Spotlight](https://github.com/codrops/CodropsTemplate/wiki/Studio-Spotlight), [Creative Process](https://github.com/codrops/CodropsTemplate/wiki/Creative-Process), [Artist Feature](https://github.com/codrops/CodropsTemplate/wiki/Feature). 
 
 - **If you're writing a tutorial**, see our [tutorials section](https://tympanus.net/codrops/category/tutorials/) for examples. Note that, if not agreed otherwise, the article/demo should be exclusive, meaning that a duplicate should not be published anywhere else.
 
