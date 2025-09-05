@@ -6,7 +6,7 @@ You can write your article now. Simply use the blocks available when you type "/
 
 Relevant blocks are: **Prismatic (for code), Image, Video, Gallery, Paragraph, Heading, Quote and List**
 
-**Please don't add any styling to the (text) elements on the right sidebar, simply use the default styles of paragraphs, headings, links, etc. **
+**Please don't add any styling to the (text) elements on the right sidebar, simply use the default styles of paragraphs, headings, links, etc.**
 
 If you'd like to preview your article click the following icon:
 
