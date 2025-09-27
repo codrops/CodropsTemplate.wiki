@@ -18,7 +18,7 @@ Here’s a rough guide to help you approach your feature.
 Share **4 to 8 standout projects**. For each, you can include:
 
 - **Description**: What was the project about? Who was it for?  
-- **Visuals**: Images or videos (MP4, optimized if possible).  
+- **Visuals**: Images or videos (MP4, optimized if possible). Please add a short title as caption to each.
 - **Optional details**:  
   - Challenges: What obstacles did you face and how did you overcome them?  
   - Achievements: Awards, recognition, or notable results.  
