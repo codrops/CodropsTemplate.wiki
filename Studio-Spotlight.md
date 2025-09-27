@@ -48,5 +48,7 @@ Share **4 to 8 standout projects**. For each, you can include:
   - [HandBrake](https://handbrake.fr/)  
   - [VideoSmaller](https://www.videosmaller.com/)  
 
+- **Share a Google Drive folder** for all the assets (name it studio-spotlight-yourname)
+
 ## Questions?
 If anything’s unclear, feel free to reach out: [crnacura@gmail.com](mailto:crnacura@gmail.com).
