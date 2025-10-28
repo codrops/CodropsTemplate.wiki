@@ -34,11 +34,9 @@ Share **4 to 8 standout projects**. For each, you can include:
 ## Visuals & Assets
 
 - **Featured Image**:  
-  - Ratio: 4/3 (1600 × 1200)  
-  - Example: [see here](https://codrops-1f606.kxcdn.com/codrops/wp-content/uploads/2025/08/clarisse-1536x1152.jpg?x23607) 
-  - Should include: “**Studio Spotlight**”, the [Codrops logo](https://tympanus.net/codrops/wp-content/uploads/2025/02/codrops-logo-2025.svg), and your name/logo.  
-  - Art direction: Feel free to make it your own! The Codrops blue is **#485ae1**.  
-
+  - Ratio: 4/3 (1600 × 1200)
+  - Darkened background of featured works with your logo in white in the center (about 40% of width).
+ 
 - **Instagram Slides (optional but encouraged)**:  
   - Create a few slides like [these examples](https://www.instagram.com/p/DNYfqlDsWXx/?img_index=1).  
   - We can share them as a collaborative post.  
