@@ -28,7 +28,8 @@ Share **4 to 8 standout projects**. For each, you can include:
 - How would you describe your studio culture?  
 - What makes your team unique?  
 - Any traditions, values, or ways of working that define you?  
-- Optional: team photos, behind-the-scenes, or your workspace.  
+- Optional: team photos, behind-the-scenes, or your workspace. 
+- Close it up with some last words, something fun, or a call to action to join your team. 
 
 ## Visuals & Assets
 
