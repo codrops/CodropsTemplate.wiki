@@ -8,7 +8,7 @@ Welcome and thank you for your interest in contributing! We're excited to collab
 
 - **If you're writing a tutorial**, see our [tutorials section](https://tympanus.net/codrops/category/tutorials/) for examples. Note that, if not agreed otherwise, the article/demo should be exclusive, meaning that a duplicate should not be published anywhere else.
 
-- **Pick a submission date**: To help us stay organized and ensure a smooth publishing process, please pick a date from [this calendar](https://calendar.app.google/9aqzV86UQSK2cGnHA) (it's not a real meeting).
+- **Pick a submission date**: To help us stay organized and ensure a smooth publishing process, please pick a date from [this calendar](https://calendar.app.google/9aqzV86UQSK2cGnHA) (it's not a real meeting). We'll then coordinate a publication date together after draft submission.
 
 - **Please don't edit the article after publication**! Send us changes directly and we'll make sure to update the article.
 
