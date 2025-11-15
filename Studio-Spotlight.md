@@ -1,4 +1,5 @@
-If you’re a studio or agency, we’d love to feature your journey, your work, and the people behind it.  
+If you’re a studio or agency, we’d love to feature your journey, your work, and the people behind it through an intimate, editorial feature.
+
 Here’s a rough guide to help you approach your feature.
 
 ## 1. Brief Introduction
