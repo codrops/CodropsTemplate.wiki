@@ -8,7 +8,7 @@ Welcome and thank you for your interest in contributing! We're excited to collab
 
 - **If you're writing a tutorial**, see our [tutorials section](https://tympanus.net/codrops/category/tutorials/) for examples. Note that, if not agreed otherwise, the article/demo should be exclusive, meaning that a duplicate should not be published anywhere else.
 
-- We'd love for you to write your first draft **in your own words**, and then use AI just to help polish or clarify things. Please don't stress if your English isn't perfect. What matters most to us is your voice, your story, and your authenticity.
+- We'd love for you to write the article **in your own words**. Only use AI to help polish or clarify things when really needed. Please don't stress if your English isn't perfect. What matters most to us is your voice, your story, and your authenticity.
 
 - **Pick a submission date**: To help us stay organized and ensure a smooth publishing process, please pick a date from [this calendar](https://calendar.app.google/9aqzV86UQSK2cGnHA) (it's not a real meeting). We'll then coordinate a publication date together after draft submission.
 
