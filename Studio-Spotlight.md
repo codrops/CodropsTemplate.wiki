@@ -38,9 +38,10 @@ Share **4 to 8 standout projects**. For each, you can include:
   - Ratio: 4/3 (1600 × 1200)
   - Darkened background of featured works with your logo in white in the center (about 40% of width).
  
-- **Instagram Slides (optional but encouraged)**:  
-  - Create a few slides like [these examples](https://www.instagram.com/p/DNYfqlDsWXx/?img_index=1).  
-  - We can share them as a collaborative post.  
+- **Instagram**:  
+  - 4/5 ratio showreel video we can use for sharing 
+  - Optionally create a few slides like [these examples](https://www.instagram.com/p/DNYfqlDsWXx/?img_index=1).  
+  - We will share as a collaborative post.  
 
 - **Codrops Logotype (vector)**: [Download here](https://tympanus.net/codrops/wp-content/uploads/2024/08/codrops_logo.svg).  
 
