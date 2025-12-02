@@ -1,7 +1,7 @@
 Some tips on how to write a great Codrops tutorial.
 
 ## Style
-- Write clearly and conversationally — focus on teaching, not selling.  
+- Write clearly and conversationally, focus on teaching, not selling.  
 - Blend creativity with technical depth: connect design ideas to implementation choices.  
 - Share your reasoning and process, not just the end result.  
 - Keep the tone friendly, approachable, and professional.
@@ -16,23 +16,19 @@ Provide a short background or design inspiration that grounds the idea. This hel
 
 ### 3. Implementation
 Walk through the build step by step:
-- Use concise, focused code snippets.  
-- Prefer plain JavaScript or minimal dependencies unless something else is required.  
-- Explain the logic behind the code or technique.  
-- Emphasize clarity and replicability.
+- Use concise, focused code snippets. 
+- Explain the logic behind the code or technique. 
 
 ### 4. Refinement
 Cover the details that make the project production-ready:
 - Responsiveness  
-- Performance considerations  
-- Code organization or structuring tips  
-- Design polish and interaction details
+- Performance considerations
 
 ### 5. Accessibility
-Address relevant accessibility considerations such as reduced motion preferences, color contrast, input alternatives, or semantic structure.
+You can address relevant accessibility considerations such as reduced motion preferences, color contrast, input alternatives, or semantic structure.
 
 ### 6. Wrap-Up
-Summarize what the reader learned, show the final result, and link to demos, resources, or your author profile.
+Summarize what the reader learned, show the final result, and link to resources/credits.
 
 ## Writing Approach
 - Keep snippets small and tightly focused.  
@@ -41,7 +37,6 @@ Summarize what the reader learned, show the final result, and link to demos, res
 
 ## Tone
 - Clear, confident, and instructive. But be yourself.
-- Technically accurate while still highlighting creative possibilities.
 
 ## Further Inspiration
 Browse more Codrops tutorials:  
