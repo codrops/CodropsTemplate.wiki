@@ -1,4 +1,4 @@
-# How to write a great Codrops tutorial  
+Some tips on how to write a great Codrops tutorial.
 
 ## Style
 - Write clearly and conversationally — focus on teaching, not selling.  
