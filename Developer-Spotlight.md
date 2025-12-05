@@ -42,14 +42,4 @@ Wrap things up however you like:
 
 ---
 
-### Featured Image  
-- **Size:** 1600×1200 (4:3 ratio)  
-- Include:
-  - "Developer Spotlight"
-  - Your name
-  - The [Codrops logo](https://tympanus.net/codrops/wp-content/uploads/2025/02/codrops-logo-2025.svg)
-  - Use the Codrops blue: `#485ae1`
-
-Don’t worry if design isn’t your thing—just send us a photo or logo and we’ll take care of it.
-
-Questions? We’re here to help. Feel free to reach out at [codrops@gmail.com](mailto:codrops@gmail.com).
+Please send a high-res photo of you to [crnacura@gmail.com](mailto:crnacura@gmail.com) for the featured image.
