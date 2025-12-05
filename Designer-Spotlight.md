@@ -27,9 +27,9 @@ You can see all previous spotlights [here](https://tympanus.net/codrops/tag/desi
  * Message to Readers: Any advice or personal message, a quote, anything you learned, you want to share?
  * Contact Information: How can people follow your work or get in touch?
 
-The featured image should be of ratio 4/3 (1600/1200) like this [example](https://tympanus.net/codrops/wp-content/uploads/2024/07/Artemii_DesignerSpotlight-1536x1152.jpg?x49793). We encourage you to create your own unique version of the featured image, just include "Designer Spotlight", the [Codrops logo](https://tympanus.net/codrops/wp-content/uploads/2025/02/codrops-logo-2025.svg) and your name and image/logo. The (new) Codrops blue is #485ae1.
+The featured image should be of ratio 4:3 (1600px x 1200px) like this [example](https://tympanus.net/codrops/wp-content/uploads/2024/07/Artemii_DesignerSpotlight-1536x1152.jpg?x49793). We encourage you to create your own unique version of the featured image, just include "Designer Spotlight", the [Codrops logo](https://tympanus.net/codrops/wp-content/uploads/2025/02/codrops-logo-2025.svg) and your name and image/logo. The (new) Codrops blue is #485ae1.
  
-For Instagram (if you're on it), it would be fantastic if you also create a cover and some slides like [these ones](https://www.instagram.com/p/DGU4aPuyQLC/?img_index=1) which we can then share as a collaborative post. 
+For Instagram (if you're on it), it would be fantastic if you also create a cover and some slides (4:5 ratio) like [these ones](https://www.instagram.com/p/DGU4aPuyQLC/?img_index=1) which we can then share as a collaborative post. 
 
 If you need our logotype in vector format, you can download it [here](https://tympanus.net/codrops/wp-content/uploads/2024/08/codrops_logo.svg).
 
