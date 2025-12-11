@@ -1,4 +1,4 @@
-A rough guide on how to approach your spotlight feature.
+The Designer Spotlight is a self-written feature where you share your story, work, and process using this simple template as a starting point. Feel free to adapt or expand it in whatever way best reflects you and your practice.
 
 You can see all previous spotlights [here](https://tympanus.net/codrops/tag/designer-spotlight/).
 
