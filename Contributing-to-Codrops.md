@@ -14,6 +14,5 @@ Welcome and thank you for your interest in contributing! We're excited to collab
 
 - **Please don't edit the article after publication**! Send us changes directly and we'll make sure to update the article.
 
-- **In case you are creating a demo** that will be hosted on Codrops, please have a look at these [tips](https://github.com/codrops/CodropsTemplate/wiki/Demo).
 
 Any questions? **Just shoot us an [email](crnacura@gmail.com)**
