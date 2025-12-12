@@ -19,6 +19,6 @@ Welcome and thank you for your interest in contributing! We're excited to collab
 * [Creative Process](https://github.com/codrops/CodropsTemplate/wiki/Creative-Process)
 * [Artist Feature](https://github.com/codrops/CodropsTemplate/wiki/Feature). 
 
-7. Once you are ready, just hit the submit button and let us know that your article is ready for review :) We'll polish everything up and get it ready for publication (about one week after your chosen submission date).
+7. Once you are ready, just hit the submit button and let us know that your article is ready for review :) We'll polish everything up and get it ready for publication.
 
 **Please don't edit the article after publication**! Send us changes directly and we'll make sure to update the article.
