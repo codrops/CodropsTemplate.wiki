@@ -10,7 +10,7 @@ Welcome and thank you for your interest in contributing! We're excited to collab
 
 5. **Pick a submission & publication date**: To help us stay organized and ensure a smooth publishing process, please pick a date from [this calendar](https://calendar.app.google/9aqzV86UQSK2cGnHA) (it's not a real meeting). The date you choose serves as submission date and publication will be reserved for 7 days later. 
 
-6. Follow the relevant guides: 
+6. Follow the relevant guide: 
 * [Tutorial](https://github.com/codrops/CodropsTemplate/wiki/Tutorial)
 * [Case Study](https://github.com/codrops/CodropsTemplate/wiki/Case-Study)
 * [Designer Spotlight](https://github.com/codrops/CodropsTemplate/wiki/Designer-Spotlight)
