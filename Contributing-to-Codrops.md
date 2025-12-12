@@ -13,6 +13,3 @@ Welcome and thank you for your interest in contributing! We're excited to collab
 - **Pick a submission & publication date**: To help us stay organized and ensure a smooth publishing process, please pick a date from [this calendar](https://calendar.app.google/9aqzV86UQSK2cGnHA) (it's not a real meeting). The date you choose serves as submission date and publication will be reserved for 7 days later. 
 
 - **Please don't edit the article after publication**! Send us changes directly and we'll make sure to update the article.
-
-
-Any questions? **Just shoot us an [email](crnacura@gmail.com)**
