@@ -11,13 +11,13 @@ Welcome and thank you for your interest in contributing! We're excited to collab
 5. **Pick a submission & publication date**: To help us stay organized and ensure a smooth publishing process, please pick a date from [this calendar](https://calendar.app.google/9aqzV86UQSK2cGnHA) (it's not a real meeting). The date you choose serves as submission date and publication will be reserved for 7 days later. 
 
 6. Follow the relevant guides: 
-> [Tutorial](https://github.com/codrops/CodropsTemplate/wiki/Tutorial)
-> [Case Study](https://github.com/codrops/CodropsTemplate/wiki/Case-Study)
-> [Designer Spotlight](https://github.com/codrops/CodropsTemplate/wiki/Designer-Spotlight)
-> [Developer Spotlight](https://github.com/codrops/CodropsTemplate/wiki/Developer-Spotlight)
-> [Studio/Agency Spotlight](https://github.com/codrops/CodropsTemplate/wiki/Studio-Spotlight), 
-> [Creative Process](https://github.com/codrops/CodropsTemplate/wiki/Creative-Process)
-> [Artist Feature](https://github.com/codrops/CodropsTemplate/wiki/Feature). 
+* [Tutorial](https://github.com/codrops/CodropsTemplate/wiki/Tutorial)
+* [Case Study](https://github.com/codrops/CodropsTemplate/wiki/Case-Study)
+* [Designer Spotlight](https://github.com/codrops/CodropsTemplate/wiki/Designer-Spotlight)
+* [Developer Spotlight](https://github.com/codrops/CodropsTemplate/wiki/Developer-Spotlight)
+* [Studio/Agency Spotlight](https://github.com/codrops/CodropsTemplate/wiki/Studio-Spotlight), 
+* [Creative Process](https://github.com/codrops/CodropsTemplate/wiki/Creative-Process)
+* [Artist Feature](https://github.com/codrops/CodropsTemplate/wiki/Feature). 
 
 7. Once you are ready, just hit the submit button and let us know that your article is ready for review :) We'll polish everything up and get it ready for publication (about one week after your chosen submission date).
 
