@@ -46,5 +46,6 @@ _This is just a guide, feel free to adjust to your specific case, every tutorial
 
 Note that, if not agreed otherwise, the article/demo should be exclusive, meaning that a duplicate should not be published anywhere else.
 
+**In case you are creating a demo** that will be hosted on Codrops, please have a look at these [tips](https://github.com/codrops/CodropsTemplate/wiki/Demo).
 
 
