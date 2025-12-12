@@ -44,5 +44,7 @@ https://tympanus.net/codrops/category/tutorials/
 
 _This is just a guide, feel free to adjust to your specific case, every tutorial is unique!_
 
+Note that, if not agreed otherwise, the article/demo should be exclusive, meaning that a duplicate should not be published anywhere else.
+
 
 
