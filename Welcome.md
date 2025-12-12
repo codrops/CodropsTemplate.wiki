@@ -1,0 +1,1 @@
+Check out the navigation on the right for details.
