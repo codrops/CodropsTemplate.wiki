@@ -1,5 +1,7 @@
 The Designer Spotlight is a self-written feature where you share your story, work, and process using this simple template as a starting point. Feel free to adapt or expand it in whatever way best reflects you and your practice.
 
+You can choose which sections you’d like to include, rearrange them, or rename the headings in a way that feels most natural to your voice and style.
+
 You can see all previous spotlights [here](https://tympanus.net/codrops/tag/designer-spotlight/).
 
 ### 1. Brief Introduction
