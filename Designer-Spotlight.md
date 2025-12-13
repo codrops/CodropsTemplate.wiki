@@ -36,5 +36,3 @@ For Instagram (if you're on it), it would be fantastic if you also create a cove
 If you need our logotype in vector format, you can download it [here](https://tympanus.net/codrops/wp-content/uploads/2024/08/codrops_logo.svg).
 
 For the uploaded videos it would be great if they could be of MP4 format and optimized. You can use tools like [HandBrake](https://handbrake.fr/) which drastically reduce video size or an online tool like [VideoSmaller](https://www.videosmaller.com/). Let us know if you need help with that!
-
-Any questions? Shoot us an [email](crnacura@gmail.com). 
