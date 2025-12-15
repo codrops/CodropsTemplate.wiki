@@ -1,6 +1,6 @@
-If you’re a studio or agency, we’d love to feature your journey, your work, and the people behind it through an intimate, editorial feature.
+If you're a studio or agency, we'd love to spotlight not just what you make, but who you are. This feature is designed as an intimate, editorial look at your journey: your origins, your way of working, and the people behind the projects. Beyond a traditional showcase, we want this to feel personal: a space where your story, perspective, and character come through as clearly as your work.
 
-Here’s a rough guide to help you approach your feature.
+Think of this as a narrative rather than a template. Use the structure below as a guide, but feel free to shape it with your own voice and emphasis. Open with the moments that defined your beginnings, reflect on the path that brought you here, and close with what matters most to you now: your culture, your values, or what's next. The goal is for readers to understand not only what you do, but why you do it, and what makes your studio unmistakably yours.
 
 ## 1. Brief Introduction
 - A short paragraph about your studio/agency:  
@@ -13,7 +13,7 @@ Here’s a rough guide to help you approach your feature.
 - Who are the founders and what's their background?
 - How did the idea for the studio come about?  
 - What were the early days like?  
-- Key milestones or turning points along the way.  
+- Key milestones and defining moments along the way
 
 ## 3. Showcase
 Share **4 to 8 standout projects**. For each, you can include:
@@ -29,27 +29,23 @@ Share **4 to 8 standout projects**. For each, you can include:
 - How would you describe your studio culture?  
 - What makes your team unique?  
 - Any traditions, values, or ways of working that define you?  
-- Optional: team photos, behind-the-scenes, or your workspace. 
-- Close it up with some last words, something fun, or a call to action to join your team. 
+- Visuals: team photos, behind-the-scenes, or your workspaces
+- Close it up with some last words, something fun, or a call to action to join your team
 
 ## Visuals & Assets
 
 - **Featured Image**:  
-  - Ratio: 4/3 (1600 × 1200)
-  - Darkened background of featured works with your logo in white in the center (about 40% of width).
+  - Ratio: 4:3 (1600 × 1200)
+  - Optimally clean with your logo very visible in the center, or if preferred, something more creative, see [these examples](https://tympanus.net/codrops/tag/studio-spotlight/)
  
-- **Instagram**:  
-  - 4/5 ratio showreel video we can use for sharing 
-  - Optionally create a few slides like [these examples](https://www.instagram.com/p/DNYfqlDsWXx/?img_index=1).  
-  - We will share as a collaborative post.  
-
-- **Codrops Logotype (vector)**: [Download here](https://tympanus.net/codrops/wp-content/uploads/2024/08/codrops_logo.svg).  
-
-- **Video optimization tools** (if you need to shrink file size):  
-  - [HandBrake](https://handbrake.fr/)  
-  - [VideoSmaller](https://www.videosmaller.com/)  
+- **Socials**:
+  - Branded video/reel with ratio 4:3 or 16:9 (can be your existing studio's reel)
+  - **Instagram**:  
+    - 4:5 ratio showreel video we can use for sharing 
+    - Optionally create a few slides like [these examples](https://www.instagram.com/p/DNYfqlDsWXx/?img_index=1).  
+    - We will share as a collaborative post.    
 
 - **Share a Google Drive folder** for all the assets (name it studio-spotlight-yourname)
 
 ## Questions?
-If anything’s unclear, feel free to reach out: [crnacura@gmail.com](mailto:crnacura@gmail.com).
+If anything's unclear, feel free to reach out directly to me: [crnacura@gmail.com](mailto:crnacura@gmail.com).
