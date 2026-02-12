@@ -11,7 +11,7 @@ If your approach is more design-led, that’s great, too! Feel free to include e
   What frameworks or libraries did you use, and why were they a good fit?
 
 - **Feature breakdowns**  
-  Pick a few standout interactions, animations, or components. Walk through how they work—feel free to include code snippets if they help explain the implementation.
+  Pick a few standout interactions, animations, or components. Walk through how they work—please include interesting code snippets to help explain the implementation.
 
 - **Visual & interaction design**  
   Scroll-based effects, transitions, shaders, physics—whatever brings the project to life, explain your thinking behind it.
