@@ -14,7 +14,7 @@ If you'd like to preview your article click the following icon:
 
 Images should be a maximum of 1600 pixels wide. 
 
-Videos should be MP4 format and you can optimize them using https://www.videosmaller.com/ Try keeping each video below 5MB.
+Videos should be **MP4 format** and you can optimize them using https://www.videosmaller.com/ Try keeping each video below 5MB. Please don't upload MOV files.
 
 The featured image should be of 4:3 ratio. This is set in the right sidebar under "Featured Image". Here you can also edit the excerpt that will appear underneath the title: 
 
