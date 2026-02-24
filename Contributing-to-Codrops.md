@@ -1,4 +1,4 @@
-Welcome and thank you for your interest in contributing! We're excited to collaborate with creatives like you!
+Welcome and thank you for your interest in contributing! We're excited to collaborate with creatives like you! Here's a guide on how to get started:
 
 1. **We'll create an account for you on Codrops** where you can write the article. **Please get familiar** with the writing tools available in this [guide](https://github.com/crnacura/CodropsTemplate/wiki/Writing-the-article).
 
