@@ -13,9 +13,9 @@ Welcome and thank you for your interest in contributing! We're excited to collab
  * [Case Study](https://github.com/codrops/CodropsTemplate/wiki/Case-Study)
  * [Designer Spotlight](https://github.com/codrops/CodropsTemplate/wiki/Designer-Spotlight)
  * [Developer Spotlight](https://github.com/codrops/CodropsTemplate/wiki/Developer-Spotlight)
- * [Studio/Agency Spotlight](https://github.com/codrops/CodropsTemplate/wiki/Studio-Spotlight), 
+ * [Studio/Agency Spotlight](https://github.com/codrops/CodropsTemplate/wiki/Studio-Spotlight)
  * [Creative Process](https://github.com/codrops/CodropsTemplate/wiki/Creative-Process)
- * [Artist Feature](https://github.com/codrops/CodropsTemplate/wiki/Feature). 
+ * [Artist Feature](https://github.com/codrops/CodropsTemplate/wiki/Feature)
 
 6. In case you are creating a demo that will be hosted on Codrops, please have a look at these [tips](https://github.com/codrops/CodropsTemplate/wiki/Demo). 
 
