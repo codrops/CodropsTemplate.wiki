@@ -21,4 +21,6 @@ Welcome and thank you for your interest in contributing! We're excited to collab
 
 7. Once you are ready, just hit the submit button and let us know that your article is ready for review :) We'll polish everything up and get it ready for publication. Under your [profile](https://tympanus.net/codrops/wp-admin/profile.php), please fill in your bio and social links and upload a profile image.
 
+8. We'd appreciate if you could create your own post on social media, this will help spread your work more efficiently. 
+
 **Please don't edit the article after publication**! Send us changes directly and we'll make sure to update the article.
