@@ -16,7 +16,7 @@ Images should be a maximum of 1600 pixels wide.
 
 Videos should be **MP4 format** and you can optimize them using https://www.videosmaller.com/ Try keeping each video below 5MB. Please don't upload MOV files.
 
-The featured image should be of 4:3 ratio. This is set in the right sidebar under "Featured Image". Here you can also edit the excerpt that will appear underneath the title: 
+The featured image should be of 4:3 ratio (1200 x 900 is optimal). This is set in the right sidebar under "Featured Image". Here you can also edit the excerpt that will appear underneath the title: 
 
 ![image 2025-07-25 at 17 12 04](https://github.com/user-attachments/assets/b599ae08-b660-4720-83cc-1ef01629f177)
 
