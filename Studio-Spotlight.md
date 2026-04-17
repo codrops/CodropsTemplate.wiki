@@ -42,7 +42,7 @@ Share **4 to 8 standout projects**. For each, you can include:
   - Branded video/reel with ratio 4:3 or 16:9 (can be your existing studio's reel)
   - **Instagram**:  
     - 4:5 ratio showreel video we can use for sharing 
-    - Optionally create a few slides like [these examples](https://www.instagram.com/p/DNYfqlDsWXx/?img_index=1).  
+    - Optionally, create a few slides like [these examples](https://www.instagram.com/p/DNYfqlDsWXx/?img_index=1).  
     - We will share as a collaborative post.    
 
 - **Share a Google Drive folder** for all the assets (name it studio-spotlight-yourname)
