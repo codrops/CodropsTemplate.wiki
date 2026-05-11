@@ -6,7 +6,7 @@ Welcome and thank you for your interest in contributing! We're excited to collab
 
 3. Please note that, unless specifically approved, **your article must not be republished on other platforms in a similar or identical form**, meaning it cannot reuse the same text, structure, or main content as the Codrops version.
 
-4. **Pick a submission & publication date**: To help us stay organized and ensure a smooth publishing process, please pick a date from [this calendar](https://calendar.app.google/9aqzV86UQSK2cGnHA) (it's not a real meeting). The date you choose serves as submission date and publication will be reserved for 7 days later. You can, of course, submit the article earlier then the date you choose!
+4. **Pick a submission date**: To enter our publication pipeline, please select a date from [this calendar](https://calendar.app.google/9aqzV86UQSK2cGnHA?utm_source=chatgpt.com) (it’s not a real meeting). The date you choose will serve as your official submission date, and we’ll reserve a publication slot within the following two weeks. You're welcome to submit your article any time before your selected date.
 
 5. Follow the relevant guide: 
  * [Tutorial](https://github.com/codrops/CodropsTemplate/wiki/Tutorial)
