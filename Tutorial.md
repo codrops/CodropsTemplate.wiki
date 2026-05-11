@@ -1,4 +1,4 @@
-Some tips on how to write a great Codrops tutorial.
+Some tips on how to write a great Codrops tutorial. In case you are creating a demo that will be hosted on Codrops, please have a look at these [tips](https://github.com/codrops/CodropsTemplate/wiki/Demo). 
 
 ## Style
 - Write clearly and conversationally, focus on teaching, not selling.  
@@ -45,7 +45,5 @@ https://tympanus.net/codrops/category/tutorials/
 _This is just a guide, feel free to adjust to your specific case, every tutorial is unique!_
 
 Note that, if not agreed otherwise, the article/demo should be exclusive, meaning that a duplicate should not be published anywhere else.
-
-**In case you are creating a demo** that will be hosted on Codrops, please have a look at these [tips](https://github.com/codrops/CodropsTemplate/wiki/Demo).
 
 
