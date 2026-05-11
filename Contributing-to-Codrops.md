@@ -17,10 +17,8 @@ Welcome and thank you for your interest in contributing! We're excited to collab
  * [Creative Process](https://github.com/codrops/CodropsTemplate/wiki/Creative-Process)
  * [Artist Feature](https://github.com/codrops/CodropsTemplate/wiki/Feature)
 
-6. In case you are creating a demo that will be hosted on Codrops, please have a look at these [tips](https://github.com/codrops/CodropsTemplate/wiki/Demo). 
+6. Once you are ready, just hit the submit button and let us know that your article is ready for review :) We'll polish everything up and get it ready for publication. Under your [profile](https://tympanus.net/codrops/wp-admin/profile.php), please fill in your bio and social links and upload a profile image.
 
-7. Once you are ready, just hit the submit button and let us know that your article is ready for review :) We'll polish everything up and get it ready for publication. Under your [profile](https://tympanus.net/codrops/wp-admin/profile.php), please fill in your bio and social links and upload a profile image.
-
-8. We'd appreciate if you could create your own post on social media, this will help spread your work more efficiently. 
+7. We'd appreciate if you could create your own post on social media, this will help spread your work more efficiently. 
 
 **Please don't edit the article after publication**! Send us changes directly and we'll make sure to update the article.
