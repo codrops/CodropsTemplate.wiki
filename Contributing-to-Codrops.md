@@ -8,6 +8,8 @@ Welcome and thank you for your interest in contributing! We're excited to collab
 
 4. **Pick a submission date**: To enter our publication pipeline, please select a date from [this calendar](https://calendar.app.google/9aqzV86UQSK2cGnHA?utm_source=chatgpt.com) (it’s not a real meeting). The date you choose will serve as your **official submission date**, and we’ll reserve a publication slot within the following two weeks. You're welcome to submit your article any time before your selected date.
 
+5. **Complete your profile**: You can add social links, your bio and an image to your profile [here](https://tympanus.net/codrops/wp-admin/profile.php).
+
 5. Follow the relevant guide: 
  * [Tutorial](https://github.com/codrops/CodropsTemplate/wiki/Tutorial)
  * [Case Study](https://github.com/codrops/CodropsTemplate/wiki/Case-Study)
