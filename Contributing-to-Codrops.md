@@ -10,7 +10,7 @@ Welcome and thank you for your interest in contributing! We're excited to collab
 
 5. **Complete your profile**: You can add social links, your bio and an image to your profile [here](https://tympanus.net/codrops/wp-admin/profile.php).
 
-5. Follow the relevant guide: 
+5. **Follow the relevant guide**: 
  * [Tutorial](https://github.com/codrops/CodropsTemplate/wiki/Tutorial)
  * [Case Study](https://github.com/codrops/CodropsTemplate/wiki/Case-Study)
  * [Designer Spotlight](https://github.com/codrops/CodropsTemplate/wiki/Designer-Spotlight)
@@ -19,7 +19,7 @@ Welcome and thank you for your interest in contributing! We're excited to collab
  * [Creative Process](https://github.com/codrops/CodropsTemplate/wiki/Creative-Process)
  * [Artist Feature](https://github.com/codrops/CodropsTemplate/wiki/Feature)
 
-6. Once you are ready, just hit the submit button and let us know that your article is ready for review :) We'll polish everything up and get it ready for publication. Under your [profile](https://tympanus.net/codrops/wp-admin/profile.php), please fill in your bio and social links and upload a profile image.
+6. Once you are ready, just **hit the submit button** and let us know that your article is ready for review :) We'll polish everything up and get it ready for publication.
 
 7. We'd appreciate if you could create your own post on social media, this will help spread your work more efficiently. 
 
