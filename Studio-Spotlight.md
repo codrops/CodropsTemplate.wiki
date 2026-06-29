@@ -18,7 +18,7 @@ You can browse past spotlights here: [Codrops Studio & Agency Spotlights](https:
 - Key milestones and defining moments along the way
 
 ## 3. Showcase
-Share **4 to 8 standout projects**. For each, you can include:
+Share **4 to 8 projects**. Projects that stand out, won awards or that taught your team something, that were a challenge, a milestone. For each, you can include:
 
 - **Description**: What was the project about? Who was it for?  
 - **Visuals**: Images or videos (MP4, optimized if possible, 10MB max. each)
@@ -45,9 +45,6 @@ Share **4 to 8 standout projects**. For each, you can include:
   - **Instagram**:  
     - 4:5 ratio showreel video we can use for sharing 
     - Optionally, create a few slides like [these examples](https://www.instagram.com/p/DNYfqlDsWXx/?img_index=1).  
-    - We will share as a collaborative post.    
+    - We will share as a collaborative post    
 
 - **Share a Google Drive folder** for all the assets (name it studio-spotlight-yourname)
-
-## Questions?
-If anything's unclear, feel free to reach out directly to me: [crnacura@gmail.com](mailto:crnacura@gmail.com).
