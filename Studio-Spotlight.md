@@ -48,3 +48,5 @@ Share **4 to 8 projects**. Projects that stand out, won awards or that taught yo
     - We will share as a collaborative post    
 
 - **Share a Google Drive folder** for all the assets (name it studio-spotlight-yourname)
+
+Once you hit the submit button, let us know and we'll polish everything up for release!
