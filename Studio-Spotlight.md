@@ -2,6 +2,8 @@ If you're a studio or agency, we'd love to spotlight not just what you make, but
 
 Think of this as a narrative rather than a template. Use the structure below as a guide, but feel free to shape it with your own voice and emphasis. Open with the moments that defined your beginnings, reflect on the path that brought you here, and close with what matters most to you now: your culture, your values, or what's next. The goal is for readers to understand not only what you do, but why you do it, and what makes your studio unmistakably yours.
 
+You can browse past spotlights here: [Codrops Studio & Agency Spotlights](https://tympanus.net/codrops/tag/studio-spotlight/)
+
 ## 1. Brief Introduction
 - A short paragraph about your studio/agency:  
   - Who you are  
