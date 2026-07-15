@@ -1,4 +1,4 @@
-Log in to WordPress with the credentials you have received and click on "New Post".
+Log in to WordPress with the credentials you have received and click on "Add Post".
 
 ![image 2025-07-25 at 10 35 26](https://github.com/user-attachments/assets/6980237a-dde0-491f-9cec-a211bf1e2214)
 
