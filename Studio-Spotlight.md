@@ -39,6 +39,8 @@ Share **4 to 8 projects**. Projects that stand out, won awards or that taught yo
 - **Featured Image**:  
   - Ratio: 4:3 (1600 × 1200)
   - Optimally clean with your logo very visible in the center, or if preferred, something more creative, see [these examples](https://tympanus.net/codrops/tag/studio-spotlight/)
+  - upload this as cover image on the right side of your draft
+
  
 - **Socials**:
   - Branded video/reel with ratio 4:3 or 16:9 (can be your existing studio's reel)
@@ -46,7 +48,6 @@ Share **4 to 8 projects**. Projects that stand out, won awards or that taught yo
     - 4:5 ratio showreel video we can use for sharing 
     - Optionally, create a few slides like [these examples](https://www.instagram.com/p/DNYfqlDsWXx/?img_index=1).  
     - We will share as a collaborative post    
-
-- **Share a Google Drive folder** for all the assets (name it studio-spotlight-yourname)
+    - **Share a Google Drive folder** for all these assets (name it studio-spotlight-yourname)
 
 Once you hit the submit button, let us know and we'll polish everything up for release!
