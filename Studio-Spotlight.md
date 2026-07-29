@@ -43,8 +43,8 @@ Share **4 to 8 projects**. Projects that stand out, won awards or that taught yo
 
  
 - **Socials**:
-  - Branded video/reel with ratio 4:3 or 16:9 (can be your existing studio's reel)
-  - **Instagram**:  
+  - *Branded video* with ratio 4:3 or 16:9 (can be your existing studio's reel)
+  - **Instagram video**:  
     - 4:5 ratio showreel video we can use for sharing 
     - Optionally, create a few slides like [these examples](https://www.instagram.com/p/DNYfqlDsWXx/?img_index=1).  
     - We will share as a collaborative post    
