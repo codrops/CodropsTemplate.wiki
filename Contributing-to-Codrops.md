@@ -21,6 +21,6 @@ Welcome and thank you for your interest in contributing! We're excited to collab
 
 7. Once you are ready, just **hit the submit button** and send us the edit link :) We'll polish everything up and get it ready for publication.
 
-8. We'd appreciate if you could create your own post on social media, this will help spread your work more efficiently. 
-
+8. In addition to our social media posts, it's always a good idea to also create your own posts that we can engage with. In case we miss any, please let us know.
+ 
 **Please don't edit the article after publication**! Send us changes directly and we'll make sure to update the article.
