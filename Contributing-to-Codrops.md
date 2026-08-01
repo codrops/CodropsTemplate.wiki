@@ -19,7 +19,7 @@ Welcome and thank you for your interest in contributing! We're excited to collab
  * [Creative Process](https://github.com/codrops/CodropsTemplate/wiki/Creative-Process)
  * [Artist Feature](https://github.com/codrops/CodropsTemplate/wiki/Feature)
 
-7. Once you are ready, just **hit the submit button** and let us know that your article is ready for review :) We'll polish everything up and get it ready for publication.
+7. Once you are ready, just **hit the submit button** and send us the edit link :) We'll polish everything up and get it ready for publication.
 
 8. We'd appreciate if you could create your own post on social media, this will help spread your work more efficiently. 
 
