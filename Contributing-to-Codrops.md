@@ -10,9 +10,7 @@ Welcome and thank you for your interest in contributing! We're excited to collab
 
 5. Please note that, unless specifically approved, **your article must not be republished on other platforms in a similar or identical form**, meaning it cannot reuse the same text, structure, or main content as the Codrops version.
 
-6. **Pick a submission date**: To enter our publication pipeline, please pick a submission date in our [calendar](https://calendar.google.com/calendar/appointments/schedules/AcZssZ22_1Tmn_Tv4s0tQqRYpK5XIRiK8vINfWhYFD3_G6d0NyUYodGyrScVmeFn5vhYeGmfc3XhEClh). You're welcome to submit your article any time before your selected date. We'll schedule publication about 7 days later.
-
-7. **Follow the relevant guide**: 
+6. **Follow the relevant guide**: 
  * [Tutorial](https://github.com/codrops/CodropsTemplate/wiki/Tutorial)
  * [Case Study](https://github.com/codrops/CodropsTemplate/wiki/Case-Study)
  * [Designer Spotlight](https://github.com/codrops/CodropsTemplate/wiki/Designer-Spotlight)
@@ -21,8 +19,8 @@ Welcome and thank you for your interest in contributing! We're excited to collab
  * [Creative Process](https://github.com/codrops/CodropsTemplate/wiki/Creative-Process)
  * [Artist Feature](https://github.com/codrops/CodropsTemplate/wiki/Feature)
 
-8. Once you are ready, just **hit the submit button** and let us know that your article is ready for review :) We'll polish everything up and get it ready for publication.
+7. Once you are ready, just **hit the submit button** and let us know that your article is ready for review :) We'll polish everything up and get it ready for publication.
 
-9. We'd appreciate if you could create your own post on social media, this will help spread your work more efficiently. 
+8. We'd appreciate if you could create your own post on social media, this will help spread your work more efficiently. 
 
 **Please don't edit the article after publication**! Send us changes directly and we'll make sure to update the article.
