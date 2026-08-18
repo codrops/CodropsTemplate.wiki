@@ -6,5 +6,5 @@
   * All shared code/demos will be **MIT licensed**.
   * If you have based your demo on someone else's idea, please make sure to properly credit them right at the beginning of the article and if possible, within the demo
   * Once we let you know the publish date and time, make sure to **set any GitHub repo to public** shortly before :-)
-  * Don't worry about the demo/code buttons, we will add those!
-  * Upload a video of 4:3 ratio to the post, so that we can feature your demo in our Creative Hub.
+  * Don't worry about the demo/code buttons in the article, we will add those!
+  * Please upload a video of 4:3 ratio to the post, so that we can feature your demo in our Creative Hub.
