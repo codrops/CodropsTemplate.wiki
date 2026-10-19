@@ -21,6 +21,8 @@ Welcome and thank you for your interest in contributing! We're excited to collab
 
 7. Once you are ready, just **hit the submit button** and send us the edit link :) We'll polish everything up and get it ready for publication.
 
-8. In addition to our social media posts, it's always a good idea to also create your own posts that we can engage with. In case we miss any, please let us know.
+8. **Send us videos for social media** in 4:3 (or 16:9) and 9:16 format to [editorial@codrops.com](mailto:editorial@codrops.com).
+
+9. In addition to our social media posts, it's always a good idea to also create your own posts that we can engage with. In case we miss any, please let us know.
  
 **Please don't edit the article after publication**! Send us changes directly and we'll make sure to update the article.
