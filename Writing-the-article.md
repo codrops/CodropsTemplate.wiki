@@ -10,9 +10,7 @@ Relevant blocks are: **Prismatic (for code), Image, Video, Gallery, Paragraph, H
 
 If you'd like to preview your article click the following icon:
 
-![image 2025-07-25 at 17 12 04](https://github.com/user-attachments/assets/5d36b8f9-dfc6-4692-aa21-ffc5fc32a8a3)
-
-Images should be a maximum of 1600 pixels wide. 
+![image 2025-07-25 at 17 12 04](https://github.com/user-attachments/assets/5d36b8f9-dfc6-4692-aa21-ffc5fc32a8a3) 
 
 Videos should be **MP4 format** and you can optimize them using https://www.videosmaller.com/ Try keeping each video below 5MB. Please don't upload MOV files.
 
