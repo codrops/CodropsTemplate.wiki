@@ -1,6 +1,6 @@
 Welcome and thank you for your interest in contributing! We're excited to collaborate with creatives like you! Here's a guide on how to get started:
 
-1. **We'll create an account for you on Codrops** once you let us know your email, and you will receive an email from Codrops (make sure to check your spam folder). Let us know if you can log in successfully.
+1. **Create an account on Codrops** [here](https://tympanus.net/codrops/signup/) and let us know the email you signed up with, so that we can give you Contributor status.
 
 2. **Complete your profile**: Add social links, your bio and an image to your profile [here](https://tympanus.net/codrops/wp-admin/profile.php).
 
